@@ -1,0 +1,180 @@
+@import "tailwindcss";
+
+@theme {
+  /* Color Palette from Stitch Filmography_Archive */
+  --color-accent: #DC2626;
+  --color-light-primary: #903F00;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #B45309;
+  --color-light-on-primary-container: #FFF1EB;
+  --color-light-secondary: #BB0112;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #E02928;
+  --color-light-on-secondary-container: #FFFBFF;
+  --color-light-tertiary: #005998;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #0072C0;
+  --color-light-on-tertiary-container: #EEF3FF;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #FFF8F6;
+  --color-light-on-background: #231914;
+  --color-light-surface: #FFF8F6;
+  --color-light-surface-dim: #EAD6CD;
+  --color-light-surface-bright: #FFF8F6;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #FFF1EB;
+  --color-light-surface-container: #FEEAE1;
+  --color-light-surface-container-high: #F8E4DB;
+  --color-light-surface-container-highest: #F2DFD6;
+  --color-light-on-surface: #231914;
+  --color-light-surface-variant: #FADDCE;
+  --color-light-on-surface-variant: #564338;
+  --color-light-outline: #897267;
+  --color-light-outline-variant: #DDC1B3;
+  --color-light-inverse-surface: #3A2E28;
+  --color-light-inverse-on-surface: #FFEDE5;
+  --color-light-inverse-primary: #FFB68E;
+
+  /* Typography Families */
+  --font-display: "Unbounded", sans-serif;
+  --font-headline: "Unbounded", sans-serif;
+  --font-title: "Reddit Sans", sans-serif;
+  --font-body: "Reddit Sans", sans-serif;
+  --font-label: "Reddit Sans", sans-serif;
+  --font-mono: "Source Code Pro", monospace;
+
+  /* Border Radius Scale */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-full: 9999px;
+
+  /* Spacing Tokens */
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 48px;
+  --spacing-page-margin: 24px;
+
+  /* Transitions */
+  --transition-duration-state-change: 120ms;
+  --transition-duration-surface-enter: 260ms;
+  --transition-duration-surface-exit: 160ms;
+  --transition-timing-function-state-change: ease-out;
+  --transition-timing-function-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+  --transition-timing-function-surface-exit: cubic-bezier(0.3, 0, 1, 1);
+}
+
+@layer utilities {
+  .text-display-lg {
+    font-size: 56px;
+    line-height: 62px;
+    letter-spacing: -1.2px;
+    font-weight: 800;
+  }
+  .text-display-lg-mobile {
+    font-size: 32px;
+    line-height: 38px;
+    letter-spacing: -0.6px;
+    font-weight: 800;
+  }
+  .text-display-md {
+    font-size: 40px;
+    line-height: 46px;
+    letter-spacing: -0.8px;
+    font-weight: 700;
+  }
+  .text-display-md-mobile {
+    font-size: 28px;
+    line-height: 34px;
+    letter-spacing: -0.4px;
+    font-weight: 700;
+  }
+  .text-headline-lg {
+    font-size: 34px;
+    line-height: 40px;
+    letter-spacing: -0.5px;
+    font-weight: 700;
+  }
+  .text-headline-md {
+    font-size: 24px;
+    line-height: 30px;
+    letter-spacing: -0.25px;
+    font-weight: 700;
+  }
+  .text-headline-sm {
+    font-size: 18px;
+    line-height: 24px;
+    letter-spacing: 0px;
+    font-weight: 600;
+  }
+  .text-title-lg {
+    font-size: 20px;
+    line-height: 28px;
+    letter-spacing: -0.1px;
+    font-weight: 700;
+  }
+  .text-title-md {
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0px;
+    font-weight: 700;
+  }
+  .text-body-lg {
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0px;
+    font-weight: 500;
+  }
+  .text-body-md {
+    font-size: 14px;
+    line-height: 22px;
+    letter-spacing: 0px;
+    font-weight: 400;
+  }
+  .text-body-sm {
+    font-size: 12px;
+    line-height: 18px;
+    letter-spacing: 0.1px;
+    font-weight: 500;
+  }
+  .text-label-lg {
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0.2px;
+    font-weight: 700;
+  }
+  .text-label-md {
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 0.3px;
+    font-weight: 700;
+  }
+  .text-label-sm {
+    font-size: 11px;
+    line-height: 14px;
+    letter-spacing: 0.4px;
+    font-weight: 700;
+  }
+  .text-mono-sm {
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 0.2px;
+    font-weight: 600;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

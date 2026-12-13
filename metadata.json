@@ -1,0 +1,6 @@
+{
+  "name": "Tarakverse — Filmography Archive",
+  "description": "An editorial filmography archive, fan tribute wall, and upcoming release tracker celebrating Jr. NTR's 25+ years of cinema.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
